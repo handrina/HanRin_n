@@ -1,0 +1,503 @@
+
+/* =========================
+   HANDRINA SULISTIA
+   PERSONAL BRANDING
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --navy: #142b49;
+    --blue: #25466c;
+    --silver: #aebdce;
+    --light: #edf2f7;
+    --white: #ffffff;
+    --text: #29384a;
+    --muted: #718096;
+    --shadow: 0 12px 35px rgba(20, 43, 73, 0.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVBAR */
+
+.header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 2px 15px rgba(20, 43, 73, 0.07);
+}
+
+.navbar {
+    max-width: 1150px;
+    min-height: 75px;
+    margin: auto;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #8ba6c2;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #7595b8;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--navy);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* GENERAL SECTION */
+
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 95px 25px;
+}
+
+.eyebrow {
+    color: #7895b4;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 38px;
+}
+
+.section-heading h2 span {
+    color: #829db9;
+}
+
+/* HOME */
+
+.hero {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 65px;
+    background: linear-gradient(135deg, #f3f6fa, #ffffff);
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.2;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    color: #7895b4;
+}
+
+.hero-content h2 {
+    font-size: 19px;
+    color: var(--blue);
+    margin-bottom: 18px;
+    font-weight: 600;
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    max-width: 350px;
+    justify-self: center;
+    padding: 12px;
+    background: var(--white);
+    border: 1px solid #d9e2ec;
+    border-radius: 190px 190px 25px 25px;
+    box-shadow: var(--shadow);
+}
+
+.hero-image img {
+    height: 430px;
+    border-radius: 180px 180px 18px 18px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--white);
+    padding: 12px 27px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #54769b;
+    transform: translateY(-3px);
+}
+
+/* ABOUT */
+
+.about-content,
+.journey-content {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image img,
+.journey-image img {
+    height: 380px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.about-text h3,
+.journey-text h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 27px;
+    margin-bottom: 17px;
+}
+
+.about-text p,
+.journey-text p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+/* EDUCATION */
+
+.education {
+    background: #f3f6fa;
+    max-width: 100%;
+    padding-left: max(25px, calc((100% - 1100px) / 2));
+    padding-right: max(25px, calc((100% - 1100px) / 2));
+}
+
+.info-card {
+    max-width: 750px;
+    margin: auto;
+    background: var(--white);
+    padding: 35px;
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    border-left: 4px solid #8ba6c2;
+}
+
+.card-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #9bafc5;
+}
+
+.info-card h3 {
+    color: var(--navy);
+    font-size: 20px;
+}
+
+.info-card p {
+    color: var(--muted);
+}
+
+.period {
+    display: inline-block;
+    color: #6685a6;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+/* INTERESTS */
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.interest-card {
+    padding: 30px 22px;
+    border: 1px solid #e1e8f0;
+    border-radius: 12px;
+    transition: 0.3s;
+    background: var(--white);
+}
+
+.interest-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+    border-color: #9eb3ca;
+}
+
+.interest-icon {
+    color: #7895b4;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.interest-card h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.interest-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* PROJECTS */
+
+.projects {
+    background: #f3f6fa;
+    max-width: 100%;
+    padding-left: max(25px, calc((100% - 1100px) / 2));
+    padding-right: max(25px, calc((100% - 1100px) / 2));
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.project-card {
+    padding: 32px 27px;
+    background: var(--white);
+    border-radius: 12px;
+    border-bottom: 4px solid #9db2c8;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-label {
+    color: #7895b4;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.project-card h3 {
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 15px 0 10px;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* JOURNEY */
+
+.journey-content {
+    grid-template-columns: 1fr 1fr;
+}
+
+/* CONTACT */
+
+.contact {
+    background: linear-gradient(135deg, #edf2f7, #f8fafc);
+    max-width: 100%;
+    text-align: center;
+}
+
+.contact-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 45px 30px;
+    background: var(--white);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.contact-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 25px;
+    text-align: center;
+    background: var(--navy);
+    color: #dce5ef;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        min-height: 65px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        padding: 20px 25px;
+        background: var(--white);
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 65px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        max-width: 270px;
+    }
+
+    .hero-image img {
+        height: 340px;
+    }
+
+    .section {
+        padding: 70px 22px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .about-content,
+    .journey-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-image img,
+    .journey-image img {
+        height: 300px;
+    }
+
+    .interest-grid,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card {
+        padding: 25px 20px;
+        gap: 15px;
+    }
+
+    .card-number {
+        font-size: 28px;
+    }
+}
