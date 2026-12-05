@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Handrina Sulistia | Personal Branding</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #f5f7fb;
+      color: #17243b;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #101d35;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      color: white;
+      font-family: 'Playfair Display', serif;
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #e3e9f2;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    nav a:hover {
+      color: #f4a261;
+    }
+
+    .menu-toggle {
+      display: none;
+      color: white;
+      background: none;
+      border: none;
+      font-size: 25px;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 75px 9%;
+    }
+
+    .hero {
+      min-height: 570px;
+      background: linear-gradient(135deg, #101d35, #304665);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 45px;
+    }
+
+    .hero-text {
+      max-width: 570px;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(38px, 6vw, 58px);
+      line-height: 1.2;
+      margin: 15px 0;
+    }
+
+    .hero p {
+      color: #d7dfeb;
+      margin-bottom: 20px;
+    }
+
+    .tagline {
+      color: #f4b183;
+      letter-spacing: 2px;
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+
+    .hero img {
+      width: 290px;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 150px 150px 25px 25px;
+      border: 5px solid #c4cedd;
+      box-shadow: 0 15px 35px #0005;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 34px;
+      color: #142541;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      color: #718096;
+      margin-bottom: 30px;
+    }
+
+    .about-container {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .about-container img {
+      width: 280px;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 18px;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    .light-section {
+      background: #e9eef5;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 22px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      border: 1px solid #dce3ed;
+      box-shadow: 0 8px 20px #17243b0c;
+    }
+
+    .card h3 {
+      color: #233b60;
+      margin-bottom: 10px;
+    }
+
+    .journey-container {
+      display: flex;
+      align-items: center;
+      gap: 35px;
+    }
+
+    .journey-container img {
+      width: 280px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 18px;
+    }
+
+    .social-section {
+      background: #101d35;
+      color: white;
+      text-align: center;
+    }
+
+    .social-section .section-title {
+      color: white;
+    }
+
+    .social-section .section-subtitle {
+      color: #c5cfdd;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    .social-links a {
+      display: inline-block;
+      padding: 13px 25px;
+      background: #dce4ef;
+      color: #142541;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      background: #f4a261;
+      transform: translateY(-4px);
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #101d35;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 22px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 15px 6%;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #101d35;
+        padding: 20px 8%;
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      .hero,
+      .about-container,
+      .journey-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero {
+        padding-top: 60px;
+        padding-bottom: 60px;
+      }
+
+      .hero img {
+        width: 240px;
+        height: 290px;
+      }
+
+      .about-container img,
+      .journey-container img {
+        width: 100%;
+        max-width: 300px;
+      }
+
+      section {
+        padding: 60px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Handrina.</div>
+
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Buka menu">
+      ☰
+    </button>
+
+    <nav id="navMenu">
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a href="#education" onclick="closeMenu()">Education</a>
+      <a href="#interests" onclick="closeMenu()">Interests</a>
+      <a href="#projects" onclick="closeMenu()">Projects</a>
+      <a href="#journey" onclick="closeMenu()">Journey</a>
+      <a href="#social-media" onclick="closeMenu()">Social Media</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <div class="tagline">Welcome to My Personal Website</div>
+      <h1>Handrina Sulistia</h1>
+      <p>
+        Curious by Nature, Creative by Passion.
+        A student who loves exploring ideas, creativity,
+        entrepreneurship, and new experiences.
+      </p>
+    </div>
+
+    <img src="profile.jpeg" alt="Foto profil Handrina Sulistia">
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-subtitle">A little introduction about myself.</p>
+
+    <div class="about-container">
+      <img src="about.jpeg" alt="Tentang Handrina Sulistia">
+
+      <div class="about-text">
+        <h3>Hello, I'm Handrina!</h3>
+        <p>
+          Saya adalah mahasiswa Program Studi Kewirausahaan
+          di Universitas Islam Negeri Mataram. Saya senang
+          mempelajari hal-hal baru, mengembangkan kreativitas,
+          dan mencoba berbagai pengalaman.
+        </p>
+        <p>
+          Melalui website ini, saya ingin memperkenalkan diri,
+          membagikan perjalanan, serta menampilkan ide dan
+          proyek yang sedang saya kembangkan.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="light-section" id="education">
+    <h2 class="section-title">Education</h2>
+    <p class="section-subtitle">My educational journey.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Universitas Islam Negeri Mataram</h3>
+        <p>Program Studi Kewirausahaan</p>
+        <p>Fakultas Ekonomi dan Bisnis Islam</p>
+        <p>2024 – Sekarang</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="interests">
+    <h2 class="section-title">My Interests</h2>
+    <p class="section-subtitle">Things that inspire me to keep exploring.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Creativity</h3>
+        <p>Mengeksplorasi ide dan menciptakan sesuatu yang menarik.</p>
+      </div>
+
+      <div class="card">
+        <h3>Entrepreneurship</h3>
+        <p>Mempelajari bisnis, peluang usaha, dan pengembangan ide.</p>
+      </div>
+
+      <div class="card">
+        <h3>Digital Media</h3>
+        <p>Mengenal dunia digital, media sosial, dan teknologi.</p>
+      </div>
+
+      <div class="card">
+        <h3>Personal Growth</h3>
+        <p>Terus belajar dan mengembangkan kemampuan diri.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="light-section" id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <p class="section-subtitle">Some ideas and projects I've explored.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Wovenara</h3>
+        <p>
+          Konsep bisnis fashion modern berbahan kain tenun
+          yang menggabungkan unsur tradisional dan gaya masa kini.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>HanRin_SLS</h3>
+        <p>
+          Brand toko online sebagai ruang untuk mengembangkan
+          ide bisnis dan pengalaman di dunia digital.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>UMKM Branding Research</h3>
+        <p>
+          Proyek penelitian mengenai strategi branding UMKM
+          kuliner dalam membangun brand awareness konsumen.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey">
+    <h2 class="section-title">My Journey</h2>
+    <p class="section-subtitle">Every experience is part of the process.</p>
+
+    <div class="journey-container">
+      <img src="journey.jpeg" alt="Perjalanan Handrina Sulistia">
+
+      <div>
+        <h3>Learning, Growing, and Exploring</h3>
+        <p>
+          Saya percaya bahwa setiap proses memiliki cerita.
+          Ada banyak hal yang ingin saya pelajari, pengalaman
+          yang ingin saya coba, dan tujuan yang ingin saya capai.
+        </p>
+        <p>
+          Ini adalah ruang kecil untuk mendokumentasikan
+          perjalanan saya dalam belajar dan berkembang.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="social-section" id="social-media">
+    <h2 class="section-title">Connect With HanRin_SLS</h2>
+    <p class="section-subtitle">
+      Temukan dan ikuti media sosial HanRin_SLS.
+    </p>
+
+    <div class="social-links">
+      <a href="https://www.facebook.com/share/1df5rsAZfB/"
+         target="_blank" rel="noopener noreferrer">
+        Facebook
+      </a>
+
+      <a href="https://www.tiktok.com/@juraganubi0?_r=1&_t=ZS-9By3gVZOvlh"
+         target="_blank" rel="noopener noreferrer">
+        TikTok
+      </a>
+
+      <a href="https://www.instagram.com/han_sls?cnvx=MTJ1c2k1bWRlYTFtZQ=="
+         target="_blank" rel="noopener noreferrer">
+        Instagram
+      </a>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Thank you for visiting my personal website!</p>
+    <p>Let's connect, share ideas, and create something meaningful.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Handrina Sulistia. All Rights Reserved.</p>
+    <p>Personal Branding Website</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navMenu").classList.toggle("active");
+    }
+
+    function closeMenu() {
+      document.getElementById("navMenu").classList.remove("active");
+    }
+  </script>
+
+</body>
+</html>
